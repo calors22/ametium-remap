@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.ametium.addon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityRendererMixin",
+    "ChatInterceptor",
+    "PlayerMoveC2SPacketMixin",
+    "ContainerButtonsMixin",
+    "ScreenAccessor",
+    "SplashOverlayMixin",
+    "TabsMixin",
+    "PlayerMoveC2SPacketAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
